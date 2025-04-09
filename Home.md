@@ -1,4 +1,7 @@
 ## Detecção de bordas das imagens:
+1. Remoção de cores (mantendo luminosidade)
+2. Aplicação de filtros para detecção das bordar
+3. Sobreposição das bordas sobre imagem original
 
 ### Aviao.jpeg
 
@@ -25,6 +28,9 @@
 <img width="50%" alt="Screenshot 2025-04-09 at 11 09 44" src="https://github.com/user-attachments/assets/e211b94d-e47f-454c-a86b-4a27a45f8d8b" />
 
 ## Operadores morfológicos:
+1. Filtro de ruído
+2. Conversão para preto e branco
+3. Aplicação dos operadores morfológicos
 
 ### Aviao.jpeg
 
@@ -51,6 +57,8 @@
 <img width="50%" alt="Screenshot 2025-04-09 at 11 10 00" src="https://github.com/user-attachments/assets/e070c4d5-2642-48f5-b178-44ede0e9dc3e" />
 
 ## Espaço de cores:
+1. Conversão para escala de cinza (apenas intensidade luminosa)
+2. Aplicação das transformações de cores
 
 ### Aviao.jpeg
 
